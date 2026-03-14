@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Wheel Strategy Dashboard"
+version = "1.0.0"
+id = "artifacts/wheel-dashboard"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 19420
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/wheel-dashboard run dev"
+
+[services.env]
+PORT = "19420"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/wheel-dashboard", "run", "build"]
+publicDir = "artifacts/wheel-dashboard/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

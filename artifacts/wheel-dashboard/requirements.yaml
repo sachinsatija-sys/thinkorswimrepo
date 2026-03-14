@@ -1,0 +1,16 @@
+packages:
+  "recharts": "Data visualization for the options income chart"
+  "clsx": "Utility for constructing conditional className strings conditionally"
+  "tailwind-merge": "Utility for merging tailwind classes without conflicts"
+  "date-fns": "For formatting human readable dates in history"
+  "framer-motion": "For premium smooth page transitions and micro-interactions"
+  "lucide-react": "High quality SVG icons for the dashboard"
+
+images:
+  - path: "artifacts/wheel-dashboard/public/images/auth-bg.png"
+    description: "Abstract dark premium financial background with subtle glowing green and blue nodes, deep space grey background, high tech data visualization vibe"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using generated hooks from @workspace/api-client-react directly.
+  - Relying on tailwindcss v4 native CSS variable injection.

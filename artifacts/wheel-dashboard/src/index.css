@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --color-background: hsl(0 0% 4%);
+  --color-foreground: hsl(0 0% 93%);
+  --color-muted: hsl(0 0% 12%);
+  --color-muted-foreground: hsl(0 0% 63%);
+  
+  --color-card: hsl(0 0% 7%);
+  --color-card-foreground: hsl(0 0% 93%);
+  --color-card-border: hsl(0 0% 14%);
+  
+  --color-border: hsl(0 0% 14%);
+  --color-input: hsl(0 0% 14%);
+  --color-ring: hsl(217 91% 60%);
+
+  --color-primary: hsl(217 91% 60%);
+  --color-primary-foreground: hsl(0 0% 100%);
+  
+  --color-secondary: hsl(0 0% 12%);
+  --color-secondary-foreground: hsl(0 0% 93%);
+
+  --color-accent: hsl(217 91% 60% / 0.15);
+  --color-accent-foreground: hsl(217 91% 60%);
+
+  --color-success: hsl(142 71% 45%);
+  --color-success-foreground: hsl(142 71% 45%);
+  
+  --color-danger: hsl(0 84% 60%);
+  --color-danger-foreground: hsl(0 84% 60%);
+
+  --color-warning: hsl(48 96% 53%);
+  --color-warning-foreground: hsl(48 96% 53%);
+  
+  /* Chart Colors */
+  --color-chart-csp: hsl(217 91% 60%);
+  --color-chart-cc: hsl(280 85% 60%);
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground antialiased font-sans selection:bg-primary/30;
+  }
+  
+  /* Custom Scrollbar for terminal aesthetic */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-background;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-card-border rounded-full hover:bg-muted-foreground transition-colors;
+  }
+}
